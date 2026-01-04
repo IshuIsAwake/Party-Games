@@ -1,0 +1,571 @@
+[
+  {
+    "word": "Rahul Gandhi",
+    "taboo": [
+      "Congress",
+      "Politician",
+      "Pappu",
+      "Sonia",
+      "Modi"
+    ]
+  },
+  {
+    "word": "Jee",
+    "taboo": [
+      "Exam",
+      "Engineering",
+      "IIT",
+      "Coaching",
+      "Mains",
+      "Kota",
+      "Stress"
+    ]
+  },
+  {
+    "word": "Doraemon",
+    "taboo": [
+      "Gadget",
+      "Nobita",
+      "Blue",
+      "Robot",
+      "Pocket"
+    ]
+  },
+  {
+    "word": "Pikachu",
+    "taboo": [
+      "Pokemon",
+      "Electric",
+      "Ash",
+      "Thunderbolt",
+      "Yellow"
+    ]
+  },
+  {
+    "word": "Valentines",
+    "taboo": [
+      "Love",
+      "February",
+      "Rose",
+      "Couple",
+      "Gift"
+    ]
+  },
+  {
+    "word": "DSA",
+    "taboo": [
+      "Data",
+      "Structure",
+      "Algorithm",
+      "Coding",
+      "Leetcode",
+      "Saurabh Mishra",
+      "Isha Gangauly"
+    ]
+  },
+  {
+    "word": "Breakup",
+    "taboo": [
+      "Relationship",
+      "Ex",
+      "Heart",
+      "Cry",
+      "Move on"
+    ]
+  },
+  {
+    "word": "Drake",
+    "taboo": [
+      "Rapper",
+      "God's Plan",
+      "Hotline Bling",
+      "Kendrick Lamar",
+      "One Dance"
+    ]
+  },
+  {
+    "word": "Batman",
+    "taboo": [
+      "Gotham",
+      "Bruce Wayne",
+      "Joker",
+      "Cape",
+      "Batmobile",
+      "DC",
+      "Superman"
+    ]
+  },
+  {
+    "word": "Superman",
+    "taboo": [
+      "Clark Kent",
+      "Kryptonite",
+      "Lois Lane",
+      "Cape",
+      "Batman",
+      "Krypto"
+    ]
+  },
+  {
+    "word": "Squid Games",
+    "taboo": [
+      "Netflix",
+      "Korean",
+      "Cookie",
+      "Red Light Green Light",
+      "Series",
+      "456"
+    ]
+  },
+  {
+    "word": "Breaking bad",
+    "taboo": [
+      "Heisenberg",
+      "Meth",
+      "Walter White",
+      "Jesse",
+      "Chemistry"
+    ]
+  },
+  {
+    "word": "Sydney Sweeney",
+    "taboo": [
+      "Euphoria",
+      "Voyeurs",
+      "Actress",
+      "Sexy",
+      "White Lotus",
+      "Blonde"
+    ]
+  },
+  {
+    "word": "Donald Trump",
+    "taboo": [
+      "President",
+      "Tariff",
+      "Wall",
+      "Duck",
+      "United States of America / USA",
+      "Freedom"
+    ]
+  },
+  {
+    "word": "Game of thrones",
+    "taboo": [
+      "Dragons",
+      "Jon Snow",
+      "Winter",
+      "Throne",
+      "HBO"
+    ]
+  },
+  {
+    "word": "Elvish Yadav",
+    "taboo": [
+      "YouTuber",
+      "Bigg Boss",
+      "Haryanvi",
+      "Elvish Bhai",
+      "Villain",
+      "Systummmm"
+    ]
+  },
+  {
+    "word": "Bigg Boss",
+    "taboo": [
+      "Reality",
+      "Salman Khan",
+      "Contestant",
+      "House",
+      "Vote"
+    ]
+  },
+  {
+    "word": "Girlfriend",
+    "taboo": [
+      "Love",
+      "Date",
+      "Romance",
+      "Anniversary",
+      "Proposal"
+    ]
+  },
+  {
+    "word": "Boyfriend",
+    "taboo": [
+      "Partner",
+      "Gift",
+      "Valentine",
+      "Romantic",
+      "Crush"
+    ]
+  },
+  {
+    "word": "Narender Modi",
+    "taboo": [
+      "Prime Minister",
+      "BJP",
+      "Gujarat",
+      "Rahul Gandhi",
+      "Election"
+    ]
+  },
+  {
+    "word": "Travis Scott",
+    "taboo": [
+      "Rapper",
+      "Astroworld",
+      "Kylie Jenner",
+      "Goosebumps",
+      "Fein"
+    ]
+  },
+  {
+    "word": "Virat Kohli",
+    "taboo": [
+      "Cricket",
+      "RCB",
+      "Century",
+      "Anushka",
+      "Captain"
+    ]
+  },
+  {
+    "word": "Pablo Escobar",
+    "taboo": [
+      "Narcos",
+      "Colombia",
+      "Drug",
+      "Cocaine",
+      "Cartel"
+    ]
+  },
+  {
+    "word": "Ziya Udin",
+    "taboo" : [
+      "Maths Professor" , "Dean" , "Kiran Sharma" , "Dwarf" , "Calculus"
+    ]
+  }, 
+  {
+    "word" : "lazeez",
+    "taboo" : [
+      "rolls","food","canteen","sandeep bhaiya","Dhaba"
+    ]
+  },  
+    {
+     "word" : "Poonia",
+     "taboo" : [
+      "communication","Presentation","nalayako!!","Coms Professor", "RWCS"
+    ]
+  },
+  {
+     "word" : "hostel",
+     "taboo" : [
+      "TATA","warden","rooms","gandagi" , "Bhagat Singh" , "Kalpana Chawla" , "Gargi" , "Homi Baba"
+    ]
+  },
+    {
+    "word": "Coffee",
+    "taboo": ["Caffeine", "Morning", "Drink", "Tea", "Cup"]
+  },
+  {
+    "word": "Instagram",
+    "taboo": ["Photo", "Story", "Filter", "Social Media", "Post"]
+  },
+  {
+    "word": "Netflix",
+    "taboo": ["Streaming", "Show", "Chill", "Series", "Movie"]
+  },
+  {
+    "word": "Emoji",
+    "taboo": ["Face", "Expression", "Text", "Icon", "Chat"]
+  },
+  {
+    "word": "Pizza",
+    "taboo": ["Cheese", "Slice", "Topping", "Crust", "Dominos"]
+  },
+  {
+    "word": "Google",
+    "taboo": ["Search", "Engine", "Website", "Chrome", "Internet"]
+  },
+  {
+    "word": "Selfie",
+    "taboo": ["Camera", "Photo", "Phone", "Front", "Mirror"]
+  },
+  {
+    "word": "Gym",
+    "taboo": ["Workout", "Weights", "Exercise", "Trainer", "Fitness"]
+  },
+  {
+    "word": "Biryani",
+    "taboo": ["Rice", "Chicken", "Spicy", "Hyderabadi", "Food"]
+  },
+  {
+    "word": "WiFi",
+    "taboo": ["Internet", "Router", "Signal", "Connect", "Password"]
+  },
+  {
+    "word": "Exam",
+    "taboo": ["Test", "Study", "Marks", "Paper", "Result"]
+  },
+  {
+    "word": "Birthday",
+    "taboo": ["Cake", "Party", "Gift", "Celebrate", "Age"]
+  },
+  {
+    "word": "Robot",
+    "taboo": ["Machine", "AI", "Metal", "Program", "Human"]
+  },
+  {
+    "word": "Rain",
+    "taboo": ["Umbrella", "Water", "Weather", "Drops", "Monsoon"]
+  },
+  {
+    "word": "Dream",
+    "taboo": ["Sleep", "Night", "Imagine", "Goal", "Vision"]
+  },
+  {
+    "word": "Chocolate",
+    "taboo": ["Sweet", "Cocoa", "Candy", "Brown", "Bar"]
+  },
+  {
+    "word": "Laptop",
+    "taboo": ["Computer", "Keyboard", "Screen", "Portable", "Mouse"]
+  },
+  {
+    "word": "Airport",
+    "taboo": ["Flight", "Plane", "Travel", "Passport", "Luggage"]
+  },
+  {
+    "word": "Zombie",
+    "taboo": ["Dead", "Apocalypse", "Brains", "Walk", "Undead"]
+  },
+  {
+    "word": "Dance",
+    "taboo": ["Music", "Move", "Steps", "Song", "Stage"]
+  },
+  {
+    "word": "Teacher",
+    "taboo": ["Class", "Student", "School", "Homework", "Subject"]
+  },
+  {
+    "word": "Mountain",
+    "taboo": ["Climb", "Hill", "Peak", "Snow", "Tall"]
+  },
+  {
+    "word": "Spider-Man",
+    "taboo": ["Marvel", "Peter Parker", "Web", "Hero", "Suit"]
+  },
+  {
+    "word": "Money",
+    "taboo": ["Cash", "Coins", "Bank", "Rich", "Spend"]
+  },
+  {
+    "word": "Mirror",
+    "taboo": ["Reflection", "Glass", "Look", "See", "Face"]
+  },
+  {
+    "word": "Hospital",
+    "taboo": ["Doctor", "Patient", "Nurse", "Medicine", "Sick"]
+  },
+  {
+    "word": "Election",
+    "taboo": ["Vote", "Candidate", "Party", "Government", "Campaign"]
+  },
+  {
+    "word": "Emoji",
+    "taboo": ["Face", "Text", "Expression", "Chat", "Icon"]
+  },
+  {
+    "word": "Thunder",
+    "taboo": ["Lightning", "Sound", "Storm", "Cloud", "Sky"]
+  },
+  {
+    "word": "Time",
+    "taboo": ["Clock", "Watch", "Hour", "Minute", "Late"]
+  },
+  {
+    "word": "Alien",
+    "taboo": ["Space", "UFO", "Planet", "Green", "ET"]
+  },
+  {
+    "word": "Secret",
+    "taboo": ["Tell", "Hide", "Mystery", "Whisper", "Private"]
+  },
+  {
+    "word": "Password",
+    "taboo": ["Login", "Account", "Security", "Code", "Access"]
+  },
+  {
+    "word": "Election",
+    "taboo": ["Vote", "Candidate", "Campaign", "Party", "Ballot"]
+  },
+  {
+    "word": "Dream Job",
+    "taboo": ["Work", "Career", "Goal", "Salary", "Office"]
+  },
+  {
+    "word": "Sushi",
+    "taboo": ["Fish", "Rice", "Japanese", "Roll", "Chopsticks"]
+  },
+  {
+    "word": "Robot",
+    "taboo": ["Machine", "AI", "Metal", "Program", "Human"]
+  },
+  {
+    "word": "Detective",
+    "taboo": ["Crime", "Clue", "Solve", "Sherlock", "Case"]
+  },
+  {
+    "word": "Vampire",
+    "taboo": ["Blood", "Night", "Bite", "Fangs", "Dracula"]
+  },
+  {
+    "word": "Emoji",
+    "taboo": ["Text", "Face", "Smile", "Icon", "Chat"]
+  },
+  {
+    "word": "Beach",
+    "taboo": ["Sand", "Sea", "Waves", "Sun", "Vacation"]
+  },
+  {
+    "word": "Meme",
+    "taboo": ["Funny", "Internet", "Template", "Joke", "Viral"]
+  },
+  {
+    "word": "ChatGPT",
+    "taboo": ["AI", "Answer", "Prompt", "Bot", "Question"]
+  },
+  {
+    "word": "Election",
+    "taboo": ["Vote", "Candidate", "Party", "Government", "Ballot"]
+  },
+  {
+    "word": "Universe",
+    "taboo": ["Galaxy", "Space", "Stars", "Planets", "Cosmos"]
+  },
+  {
+    "word": "Emoji",
+    "taboo": ["Face", "Expression", "Message", "Chat", "Icon"]
+  },
+  {
+    "word": "Rocket",
+    "taboo": ["Space", "Launch", "NASA", "Fly", "Astronaut"]
+  },
+  {
+    "word": "Magic",
+    "taboo": ["Trick", "Wizard", "Spell", "Illusion", "Harry Potter"]
+  },
+  {
+    "word": "Marriage",
+    "taboo": ["Wedding", "Couple", "Love", "Ring", "Vows"]
+  },
+  {
+    "word": "Universe",
+    "taboo": ["Galaxy", "Stars", "Planets", "Space", "Cosmos"]
+  },
+  {
+    "word": "Toxic Friend",
+    "taboo": ["Drama", "Manipulative", "Fake", "Energy", "Exhausted"]
+  },
+  {
+    "word": "Gym Crush",
+    "taboo": ["Workout", "Weights", "Shy", "Look", "Motivation"]
+  },
+  {
+    "word": "Phone Addiction",
+    "taboo": ["Scroll", "Reels", "Screen", "Sleep", "Obsessed"]
+  },
+  {
+    "word": "Fake Guru",
+    "taboo": ["Motivation", "YouTube", "Quotes", "Scam", "Wisdom"]
+  },
+  {
+    "word": "Mood Swing",
+    "taboo": ["Happy", "Sad", "Emotions", "Change", "Random"]
+  },
+  {
+    "word": "Social Anxiety",
+    "taboo": ["Crowd", "Talk", "Awkward", "Party", "Overthink"]
+  },
+  {
+    "word": "Silent Treatment",
+    "taboo": ["Ignore", "Fight", "Angry", "Cold", "Upset"]
+  },
+  {
+    "word": "Shower Thoughts",
+    "taboo": ["Deep", "Water", "Idea", "Alone", "Weird"]
+  },
+  {
+    "word": "Situationship",
+    "taboo": ["Confused", "Talking", "Not Dating", "Feelings", "Undefined"]
+  },
+  {
+    "word": "Rizz",
+    "taboo": ["Flirt", "Game", "Charm", "Pull", "W"]
+  },
+  {
+    "word": "Delulu",
+    "taboo": ["Fantasy", "Crush", "Reality", "Imagine", "Oblivious"]
+  },
+  {
+    "word": "Simp",
+    "taboo": ["Crush", "Obsessed", "Attention", "Desperate", "Like"]
+  },
+  {
+    "word": "Skibidi",
+    "taboo": ["Toilet", "Sigma", "Dance", "Meme", "NPC"]
+  },
+  {
+    "word": "Cap",
+    "taboo": ["Lie", "Truth", "No", "Say", "Fake"]
+  },
+  {
+    "word": "Bet",
+    "taboo": ["Okay", "Deal", "Agree", "Sure", "Challenge"]
+  },
+  {
+    "word": "Gyatt",
+    "taboo": ["Body", "Slang", "React", "Thick", "Compliment"]
+  },
+  {
+    "word": "Slay",
+    "taboo": ["Queen", "Work", "Outfit", "Confidence", "Serve"]
+  },
+  {
+    "word": "Drip",
+    "taboo": ["Outfit", "Style", "Cool", "Shoes", "Fashion"]
+  },
+  {
+    "word": "Main Character",
+    "taboo": ["Movie", "Vibe", "Attention", "Energy", "Protagonist"]
+  },
+  {
+    "word": "Goated",
+    "taboo": ["Best", "Legend", "Great", "Top", "Elite"]
+  },
+  {
+    "word": "NPC",
+    "taboo": ["Game", "Background", "Robot", "Awkward", "No Personality"]
+  },
+  {
+    "word": "Bruh Moment",
+    "taboo": ["Shock", "Fail", "Funny", "Cringe", "Speechless"]
+  },
+  {
+    "word": "Touch Grass",
+    "taboo": ["Outside", "Online", "Reality", "Screen", "Basement"]
+  },
+  {
+    "word": "Lowkey",
+    "taboo": ["Secret", "Quiet", "A Little", "Hidden", "Chill"]
+  },
+  {
+    "word": "Highkey",
+    "taboo": ["Obvious", "Loud", "Clear", "Open", "Strong"]
+  },
+  {
+    "word": "No Cap",
+    "taboo": ["Truth", "Honestly", "Real", "Swear", "Serious"]
+  }
+]
